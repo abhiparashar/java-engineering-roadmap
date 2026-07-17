@@ -30,6 +30,7 @@ Engineers who want to go beyond "knows Java syntax" to **"can design, build, deb
 | File | Contents |
 |---|---|
 | `01-junior-engineer.md` | Language mastery, collections, generics, I/O, testing, tooling, JVM basics |
+| `level-1-deep-dive/` | **Six-file expansion of Level 1** — full prose, code, and written answers to every counter-question |
 | `02-mid-level-engineer.md` | Concurrency, JVM internals, GC, Spring deep-dive, persistence, networking |
 | `03-senior-engineer.md` | Performance engineering, distributed systems, production operations, architecture |
 | `04-staff-engineer.md` | Systems at scale, language/JVM frontier, technical leadership, open source |

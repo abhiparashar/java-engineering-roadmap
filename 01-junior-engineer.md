@@ -1,5 +1,7 @@
 # Level 1 — Junior Engineer: Foundations Done Right
 
+> **📖 Full treatment:** this file is the outline. The complete deep dive — full explanations, runnable code, `javap` output, and written model answers to every counter-question — lives in [`level-1-deep-dive/`](level-1-deep-dive/README.md). Use this file as the map; use those six files as the ground.
+
 > Goal: stop writing Java that merely compiles. Start writing Java you can defend line-by-line.
 
 Most junior engineers plateau because they learn *syntax* instead of *semantics*. This level forces you through the semantics: memory model basics, equality, generics erasure, collection internals, and the tooling that professionals actually use.
